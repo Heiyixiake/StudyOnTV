@@ -1,113 +1,190 @@
 [
   {
-    "q": "床前明月光，疑是地上霜。下一句是？",
+    "q": "In the poem 'Quiet Night Thoughts', what does the poet see in front of his bed?",
     "a": [
-      "举头望明月",
-      "低头思故乡",
-      "疑是银河落九天",
-      "夜来风雨声"
+      "Bright moonlight",
+      "Frost on the ground",
+      "A flowing river",
+      "A snowy mountain"
     ],
     "k": 0,
-    "tip": "《静夜思》李白：床前明月光，疑是地上霜。举头望明月，低头思故乡。"
+    "tip": "Quiet Night Thoughts by Li Bai begins: 'Moonlight shines before my bed, I wonder if it is frost upon the ground.'"
   },
   {
-    "q": "「春眠不觉晓」的下一句是？",
+    "q": "Who wrote the famous poem 'Quiet Night Thoughts'?",
     "a": [
-      "处处闻啼鸟",
-      "夜来风雨声",
-      "花落知多少",
-      "白日依山尽"
+      "Li Bai",
+      "Du Fu",
+      "Bai Juyi",
+      "Wang Wei"
     ],
     "k": 0,
-    "tip": "《春晓》孟浩然。"
+    "tip": "Li Bai, also known as Li Taibai, was a great poet of the Tang Dynasty."
   },
   {
-    "q": "「白日依山尽」的下一句是？",
+    "q": "Who wrote the poem 'Spring Dawn'?",
     "a": [
-      "黄河入海流",
-      "欲穷千里目",
-      "更上一层楼",
-      "一片孤城万仞山"
+      "Meng Haoran",
+      "Li Bai",
+      "Du Mu",
+      "Li Shangyin"
     ],
     "k": 0,
-    "tip": "《登鹳雀楼》王之涣。"
+    "tip": "Meng Haoran was a Tang Dynasty poet known for landscape and pastoral poems."
   },
   {
-    "q": "「欲穷千里目」的下一句是？",
+    "q": "Which poet wrote 'On the Stork Tower' (登鹳雀楼)?",
     "a": [
-      "更上一层楼",
-      "黄河入海流",
-      "白日依山尽",
-      "春风吹又生"
+      "Wang Zhihuan",
+      "Li Bai",
+      "Du Fu",
+      "Bai Juyi"
     ],
     "k": 0,
-    "tip": "《登鹳雀楼》王之涣。"
+    "tip": "Wang Zhihuan wrote this famous Tang poem, containing the line 'To see a thousand miles farther, climb one more floor.'"
   },
   {
-    "q": "「离离原上草」的下一句是？",
+    "q": "In 'Thoughts on a Quiet Night', what does the poet do after seeing the moonlight?",
     "a": [
-      "一岁一枯荣",
-      "野火烧不尽",
-      "春风吹又生",
-      "远芳侵古道"
+      "Lowers his head and thinks of home",
+      "Climbs a tower",
+      "Goes for a walk",
+      "Writes a letter"
     ],
     "k": 0,
-    "tip": "《草》白居易。"
+    "tip": "The poem ends: 'I raise my head to gaze at the bright moon, then lower it thinking of my hometown.'"
   },
   {
-    "q": "「野火烧不尽」的下一句是？",
+    "q": "Which of these is a famous Tang Dynasty poet?",
     "a": [
-      "春风吹又生",
-      "一岁一枯荣",
-      "远芳侵古道",
-      "晴翠接荒城"
+      "Du Fu",
+      "Confucius",
+      "Laozi",
+      "Sima Qian"
     ],
     "k": 0,
-    "tip": "《草》白居易。"
+    "tip": "Du Fu was one of the greatest poets of the Tang Dynasty, often paired with Li Bai."
   },
   {
-    "q": "「谁知盘中餐」的下一句是？",
+    "q": "'The sun sets behind the mountains, the Yellow River flows to the sea.' Which poem is this from?",
     "a": [
-      "粒粒皆辛苦",
-      "锄禾日当午",
-      "汗滴禾下土",
-      "春种一粒粟"
+      "On the Stork Tower",
+      "Spring Dawn",
+      "Quiet Night Thoughts",
+      "Mountain Trip"
     ],
     "k": 0,
-    "tip": "《悯农》李绅。"
+    "tip": "These are the opening lines of Wang Zhihuan's 'On the Stork Tower'."
   },
   {
-    "q": "「两个黄鹂鸣翠柳」的下一句是？",
+    "q": "Which English word means 'apple' in Chinese?",
     "a": [
-      "一行白鹭上青天",
-      "窗含西岭千秋雪",
-      "门泊东吴万里船",
-      "孤帆远影碧空尽"
+      "apple",
+      "banana",
+      "orange",
+      "pear"
     ],
     "k": 0,
-    "tip": "《绝句》杜甫。"
+    "tip": "Apple is a round fruit with red or green skin."
   },
   {
-    "q": "《静夜思》的作者是谁？",
+    "q": "How do you say 'thank you' in a more casual way?",
     "a": [
-      "李白",
-      "杜甫",
-      "白居易",
-      "王维"
+      "Sorry",
+      "Thanks",
+      "Hello",
+      "Goodbye"
     ],
-    "k": 0,
-    "tip": "李白，字太白，号青莲居士。"
+    "k": 1,
+    "tip": "'Thanks' is the casual form of 'Thank you'."
   },
   {
-    "q": "《春晓》的作者是谁？",
+    "q": "Which word means a place where you borrow and read books?",
     "a": [
-      "孟浩然",
-      "李白",
-      "杜牧",
-      "李商隐"
+      "lab",
+      "library",
+      "bookstore",
+      "school"
+    ],
+    "k": 1,
+    "tip": "A library is where you can borrow books to read."
+  },
+  {
+    "q": "Which day comes right after Sunday?",
+    "a": [
+      "Saturday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "k": 1,
+    "tip": "Monday is the day after Sunday and the start of the working week."
+  },
+  {
+    "q": "Which sentence is grammatically correct?",
+    "a": [
+      "I like read books.",
+      "I likes reading books.",
+      "I like reading books.",
+      "I liking read books."
+    ],
+    "k": 2,
+    "tip": "After 'like' we can use the -ing form: 'I like reading books.'"
+  },
+  {
+    "q": "Fill in the blank: 'She ___ to school by bus.'",
+    "a": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "k": 1,
+    "tip": "For third-person singular (she/he/it), add -es to verbs ending in -o: 'goes'."
+  },
+  {
+    "q": "What is the plural form of 'cat'?",
+    "a": [
+      "cat",
+      "cates",
+      "cats",
+      "caties"
+    ],
+    "k": 2,
+    "tip": "Most nouns simply add -s to form the plural: 'cats'."
+  },
+  {
+    "q": "What is the opposite of 'big'?",
+    "a": [
+      "small",
+      "tall",
+      "long",
+      "fat"
     ],
     "k": 0,
-    "tip": "孟浩然，唐代山水田园诗人。"
+    "tip": "Big and small are opposites."
+  },
+  {
+    "q": "What does 'How old are you?' mean?",
+    "a": [
+      "What is your age?",
+      "Where are you?",
+      "What is your name?",
+      "How are you?"
+    ],
+    "k": 0,
+    "tip": "'How old are you?' asks about someone's age."
+  },
+  {
+    "q": "Which word means the first meal of the day?",
+    "a": [
+      "lunch",
+      "dinner",
+      "breakfast",
+      "supper"
+    ],
+    "k": 2,
+    "tip": "Breakfast is the meal you eat in the morning."
   },
   {
     "q": "42 - 26 = ?",
@@ -118,7 +195,7 @@
       16
     ],
     "k": 3,
-    "tip": "答案是 16。"
+    "tip": "The answer is 16."
   },
   {
     "q": "5 + 54 = ?",
@@ -129,7 +206,7 @@
       50
     ],
     "k": 0,
-    "tip": "答案是 59。"
+    "tip": "The answer is 59."
   },
   {
     "q": "29 - 19 = ?",
@@ -140,7 +217,7 @@
       0
     ],
     "k": 2,
-    "tip": "答案是 10。"
+    "tip": "The answer is 10."
   },
   {
     "q": "38 + 35 = ?",
@@ -151,7 +228,7 @@
       64
     ],
     "k": 0,
-    "tip": "答案是 73。"
+    "tip": "The answer is 73."
   },
   {
     "q": "48 + 46 = ?",
@@ -162,7 +239,7 @@
       94
     ],
     "k": 3,
-    "tip": "答案是 94。"
+    "tip": "The answer is 94."
   },
   {
     "q": "41 + 30 = ?",
@@ -173,7 +250,7 @@
       73
     ],
     "k": 0,
-    "tip": "答案是 71。"
+    "tip": "The answer is 71."
   },
   {
     "q": "11 - 9 = ?",
@@ -184,7 +261,7 @@
       2
     ],
     "k": 3,
-    "tip": "答案是 2。"
+    "tip": "The answer is 2."
   },
   {
     "q": "22 - 5 = ?",
@@ -195,7 +272,7 @@
       17
     ],
     "k": 3,
-    "tip": "答案是 17。"
+    "tip": "The answer is 17."
   },
   {
     "q": "44 - 39 = ?",
@@ -206,7 +283,7 @@
       6
     ],
     "k": 1,
-    "tip": "答案是 5。"
+    "tip": "The answer is 5."
   },
   {
     "q": "46 + 8 = ?",
@@ -217,7 +294,7 @@
       53
     ],
     "k": 1,
-    "tip": "答案是 54。"
+    "tip": "The answer is 54."
   },
   {
     "q": "51 + 32 = ?",
@@ -228,7 +305,7 @@
       93
     ],
     "k": 2,
-    "tip": "答案是 83。"
+    "tip": "The answer is 83."
   },
   {
     "q": "18 - 18 = ?",
@@ -239,7 +316,7 @@
       9
     ],
     "k": 2,
-    "tip": "答案是 0。"
+    "tip": "The answer is 0."
   },
   {
     "q": "11 + 30 = ?",
@@ -250,7 +327,7 @@
       41
     ],
     "k": 3,
-    "tip": "答案是 41。"
+    "tip": "The answer is 41."
   },
   {
     "q": "1 + 69 = ?",
@@ -261,7 +338,7 @@
       60
     ],
     "k": 2,
-    "tip": "答案是 70。"
+    "tip": "The answer is 70."
   },
   {
     "q": "51 + 7 = ?",
@@ -272,7 +349,7 @@
       58
     ],
     "k": 3,
-    "tip": "答案是 58。"
+    "tip": "The answer is 58."
   },
   {
     "q": "57 + 22 = ?",
@@ -283,7 +360,7 @@
       77
     ],
     "k": 1,
-    "tip": "答案是 79。"
+    "tip": "The answer is 79."
   },
   {
     "q": "10 - 10 = ?",
@@ -294,7 +371,7 @@
       2
     ],
     "k": 1,
-    "tip": "答案是 0。"
+    "tip": "The answer is 0."
   },
   {
     "q": "15 - 8 = ?",
@@ -305,7 +382,7 @@
       8
     ],
     "k": 0,
-    "tip": "答案是 7。"
+    "tip": "The answer is 7."
   },
   {
     "q": "95 + 2 = ?",
@@ -316,7 +393,7 @@
       97
     ],
     "k": 3,
-    "tip": "答案是 97。"
+    "tip": "The answer is 97."
   },
   {
     "q": "98 - 83 = ?",
@@ -327,7 +404,7 @@
       17
     ],
     "k": 2,
-    "tip": "答案是 15。"
+    "tip": "The answer is 15."
   },
   {
     "q": "69 - 65 = ?",
@@ -338,7 +415,7 @@
       4
     ],
     "k": 3,
-    "tip": "答案是 4。"
+    "tip": "The answer is 4."
   },
   {
     "q": "46 - 2 = ?",
@@ -349,7 +426,7 @@
       45
     ],
     "k": 2,
-    "tip": "答案是 44。"
+    "tip": "The answer is 44."
   },
   {
     "q": "47 + 7 = ?",
@@ -360,7 +437,7 @@
       56
     ],
     "k": 2,
-    "tip": "答案是 54。"
+    "tip": "The answer is 54."
   },
   {
     "q": "62 - 23 = ?",
@@ -371,7 +448,7 @@
       39
     ],
     "k": 3,
-    "tip": "答案是 39。"
+    "tip": "The answer is 39."
   },
   {
     "q": "82 + 13 = ?",
@@ -382,7 +459,7 @@
       93
     ],
     "k": 1,
-    "tip": "答案是 95。"
+    "tip": "The answer is 95."
   },
   {
     "q": "84 + 16 = ?",
@@ -393,7 +470,7 @@
       91
     ],
     "k": 0,
-    "tip": "答案是 100。"
+    "tip": "The answer is 100."
   },
   {
     "q": "28 + 28 = ?",
@@ -404,7 +481,7 @@
       58
     ],
     "k": 0,
-    "tip": "答案是 56。"
+    "tip": "The answer is 56."
   },
   {
     "q": "17 + 46 = ?",
@@ -415,7 +492,7 @@
       73
     ],
     "k": 0,
-    "tip": "答案是 63。"
+    "tip": "The answer is 63."
   },
   {
     "q": "57 - 39 = ?",
@@ -426,7 +503,7 @@
       8
     ],
     "k": 2,
-    "tip": "答案是 18。"
+    "tip": "The answer is 18."
   },
   {
     "q": "42 - 34 = ?",
@@ -437,116 +514,6 @@
       8
     ],
     "k": 3,
-    "tip": "答案是 8。"
-  },
-  {
-    "q": "“苹果”用英语怎么说？",
-    "a": [
-      "apple",
-      "banana",
-      "orange",
-      "pear"
-    ],
-    "k": 0,
-    "tip": "apple 苹果。"
-  },
-  {
-    "q": "“谢谢”用英语怎么说？",
-    "a": [
-      "Sorry",
-      "Thank you",
-      "Hello",
-      "Goodbye"
-    ],
-    "k": 1,
-    "tip": "Thank you，谢谢。"
-  },
-  {
-    "q": "“图书馆”用英语怎么说？",
-    "a": [
-      "lab",
-      "library",
-      "bookstore",
-      "school"
-    ],
-    "k": 1,
-    "tip": "library 图书馆。"
-  },
-  {
-    "q": "“星期一”用英语怎么说？",
-    "a": [
-      "Sunday",
-      "Monday",
-      "Tuesday",
-      "Friday"
-    ],
-    "k": 1,
-    "tip": "Monday 星期一。"
-  },
-  {
-    "q": "“我喜欢读书”正确的说法是？",
-    "a": [
-      "I like read books.",
-      "I likes reading books.",
-      "I like reading books.",
-      "I liking read books."
-    ],
-    "k": 2,
-    "tip": "like doing sth：I like reading books."
-  },
-  {
-    "q": "“She ___ to school by bus.” 应该填？",
-    "a": [
-      "go",
-      "goes",
-      "going",
-      "gone"
-    ],
-    "k": 1,
-    "tip": "第三人称单数动词加 es。"
-  },
-  {
-    "q": "“cat”的复数形式是？",
-    "a": [
-      "cat",
-      "cates",
-      "cats",
-      "caties"
-    ],
-    "k": 2,
-    "tip": "一般名词加 s。"
-  },
-  {
-    "q": "“big”的反义词是？",
-    "a": [
-      "small",
-      "tall",
-      "long",
-      "fat"
-    ],
-    "k": 0,
-    "tip": "big 大 ↔ small 小。"
-  },
-  {
-    "q": "“How old are you?” 是什么意思？",
-    "a": [
-      "你多大了？",
-      "你在哪里？",
-      "你叫什么？",
-      "你好吗？"
-    ],
-    "k": 0,
-    "tip": "How old are you? 你几岁了？"
-  },
-  {
-    "q": "“早餐”用英语怎么说？",
-    "a": [
-      "lunch",
-      "dinner",
-      "breakfast",
-      "supper"
-    ],
-    "k": 2,
-    "tip": "breakfast 早餐。"
+    "tip": "The answer is 8."
   }
 ]

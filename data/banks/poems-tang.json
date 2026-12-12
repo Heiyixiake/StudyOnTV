@@ -1,116 +1,116 @@
 {
-  "name": "唐诗300首（节选）",
+  "name": "English Poetry & Literature (Sample)",
   "version": 1,
   "items": [
     {
-      "q": "床前明月光，疑是地上霜。下一句是？",
+      "q": "Who wrote the play 'Romeo and Juliet'?",
       "a": [
-        "举头望明月",
-        "低头思故乡",
-        "疑是银河落九天",
-        "夜来风雨声"
+        "William Shakespeare",
+        "Charles Dickens",
+        "John Milton",
+        "Alexander Pope"
       ],
       "k": 0,
-      "tip": "《静夜思》李白：床前明月光，疑是地上霜。举头望明月，低头思故乡。"
+      "tip": "Romeo and Juliet is a tragedy by William Shakespeare."
     },
     {
-      "q": "「春眠不觉晓」的下一句是？",
+      "q": "Which poem begins with 'I wandered lonely as a cloud'?",
       "a": [
-        "处处闻啼鸟",
-        "夜来风雨声",
-        "花落知多少",
-        "白日依山尽"
+        "Daffodils",
+        "The Raven",
+        "Ode to a Nightingale",
+        "A Red, Red Rose"
       ],
       "k": 0,
-      "tip": "《春晓》孟浩然。"
+      "tip": "'Daffodils' was written by William Wordsworth."
     },
     {
-      "q": "「白日依山尽」的下一句是？",
+      "q": "Who wrote the poem 'The Raven'?",
       "a": [
-        "黄河入海流",
-        "欲穷千里目",
-        "更上一层楼",
-        "一片孤城万仞山"
+        "Edgar Allan Poe",
+        "Walt Whitman",
+        "Emily Dickinson",
+        "Robert Frost"
       ],
       "k": 0,
-      "tip": "《登鹳雀楼》王之涣。"
+      "tip": "'The Raven' is a famous poem by Edgar Allan Poe."
     },
     {
-      "q": "「欲穷千里目」的下一句是？",
+      "q": "Which poet wrote 'The Road Not Taken'?",
       "a": [
-        "更上一层楼",
-        "黄河入海流",
-        "白日依山尽",
-        "春风吹又生"
+        "Robert Frost",
+        "T. S. Eliot",
+        "Pablo Neruda",
+        "William Blake"
       ],
       "k": 0,
-      "tip": "《登鹳雀楼》王之涣。"
+      "tip": "'The Road Not Taken' is one of Robert Frost's best-known poems."
     },
     {
-      "q": "「离离原上草」的下一句是？",
+      "q": "What is a 'sonnet' in poetry?",
       "a": [
-        "一岁一枯荣",
-        "野火烧不尽",
-        "春风吹又生",
-        "远芳侵古道"
+        "A 14-line poem",
+        "A 10-line poem",
+        "A type of novel",
+        "A kind of song"
       ],
       "k": 0,
-      "tip": "《草》白居易。"
+      "tip": "A sonnet is a poem of 14 lines, often with a specific rhyme scheme."
     },
     {
-      "q": "「野火烧不尽」的下一句是？",
+      "q": "Who is known as the 'Bard of Avon'?",
       "a": [
-        "春风吹又生",
-        "一岁一枯荣",
-        "远芳侵古道",
-        "晴翠接荒城"
+        "William Shakespeare",
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "Edmund Spenser"
       ],
       "k": 0,
-      "tip": "《草》白居易。"
+      "tip": "William Shakespeare is famously called the Bard of Avon."
     },
     {
-      "q": "「谁知盘中餐」的下一句是？",
+      "q": "Which of these is a famous epic poem?",
       "a": [
-        "粒粒皆辛苦",
-        "锄禾日当午",
-        "汗滴禾下土",
-        "春种一粒粟"
+        "Paradise Lost",
+        "The Waste Land",
+        "Stopping by Woods",
+        "Annabel Lee"
       ],
       "k": 0,
-      "tip": "《悯农》李绅。"
+      "tip": "'Paradise Lost' is an epic poem by John Milton."
     },
     {
-      "q": "「两个黄鹂鸣翠柳」的下一句是？",
+      "q": "Who wrote 'Leaves of Grass'?",
       "a": [
-        "一行白鹭上青天",
-        "窗含西岭千秋雪",
-        "门泊东吴万里船",
-        "孤帆远影碧空尽"
+        "Walt Whitman",
+        "Henry David Thoreau",
+        "Ralph Waldo Emerson",
+        "Mark Twain"
       ],
       "k": 0,
-      "tip": "《绝句》杜甫。"
+      "tip": "'Leaves of Grass' is a poetry collection by Walt Whitman."
     },
     {
-      "q": "《静夜思》的作者是谁？",
+      "q": "What literary device compares two things using 'like' or 'as'?",
       "a": [
-        "李白",
-        "杜甫",
-        "白居易",
-        "王维"
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Hyperbole"
       ],
       "k": 0,
-      "tip": "李白，字太白，号青莲居士。"
+      "tip": "A simile uses 'like' or 'as' to make a comparison."
     },
     {
-      "q": "《春晓》的作者是谁？",
+      "q": "What literary device gives human qualities to non-human things?",
       "a": [
-        "孟浩然",
-        "李白",
-        "杜牧",
-        "李商隐"
+        "Personification",
+        "Simile",
+        "Metaphor",
+        "Irony"
       ],
       "k": 0,
-      "tip": "孟浩然，唐代山水田园诗人。"
+      "tip": "Personification attributes human traits to objects, animals, or ideas."
     }
   ]
 }

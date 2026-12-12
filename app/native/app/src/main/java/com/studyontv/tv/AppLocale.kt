@@ -6,10 +6,23 @@ import android.os.Build
 import java.util.Locale
 
 /**
- * 统一多语言运行时（零三方依赖，兼容 API 21+）：
- * - 默认 `"system"` 跟随设备系统语言；
- * - 设置页可手动切换为 12 种支持语言之一，实时作用于原生页面、WebView 学习页与局域网家长面板；
- * - 回退链：精确匹配 → 主语言匹配 → 英文 (`en`)。
+ * Unified multi-language runtime (zero third-party deps, API 21+ compatible).
+ *
+ * ============================================================
+ * ENGLISH EDITION FORCED
+ * ------------------------------------------------------------
+ * This build pins the entire app to English regardless of the
+ * device system language or any stored preference, so the UI,
+ * WebView study pages and the LAN parent panel are always in
+ * English. To restore upstream behaviour, revert the three
+ * marked functions (wrap / effectiveCode / resolveLocaleCode)
+ * to their original implementation.
+ * ============================================================
+ *
+ * Original behaviour (kept for reference):
+ * - default "system" follows the device language;
+ * - settings could switch to 12 supported languages;
+ * - fallback chain: exact match → primary language → English (en).
  */
 object AppLocale {
     const val SYSTEM = "system"
@@ -21,14 +34,17 @@ object AppLocale {
 
     val VALID_SETTINGS = listOf(SYSTEM) + SUPPORTED
 
-    /** 归一化配置值；非法值统一回落到 `"system"`。 */
+    /** Code that this English-only build always resolves to. */
+    private const val FORCED_CODE = "en"
+
+    /** Normalize a config value; illegal values fall back to "system". */
     fun normalizeSetting(raw: String?): String {
         val trimmed = raw?.trim().orEmpty()
         if (trimmed.isEmpty() || trimmed.equals(SYSTEM, ignoreCase = true)) return SYSTEM
         return matchSupported(trimmed) ?: SYSTEM
     }
 
-    /** 把任意 BCP-47 / Android Locale 标识映射到 12 种支持语言之一；未收录语言返回 null。 */
+    /** Map any BCP-47 / Android Locale tag to one of the 12 supported languages; null if unsupported. */
     fun matchSupported(tag: String?): String? {
         if (tag.isNullOrBlank()) return null
         val normalized = tag.trim().replace('_', '-')
@@ -44,20 +60,11 @@ object AppLocale {
         return SUPPORTED.firstOrNull { it.equals(lang, ignoreCase = true) }
     }
 
-    /** 读取系统当前语言并解析为 12 种支持语言之一（未知语言回退 `en`）。 */
-    fun resolveLocaleCode(setting: String?, systemLocale: Locale = systemLocale()): String {
-        val clean = normalizeSetting(setting)
-        if (clean != SYSTEM) return clean
-        val tag = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            systemLocale.toLanguageTag()
-        } else {
-            "${systemLocale.language}-${systemLocale.country}"
-        }
-        return matchSupported(tag) ?: matchSupported(systemLocale.language) ?: "en"
-    }
+    /** FORCED ENGLISH: always return "en" regardless of setting or system locale. */
+    fun resolveLocaleCode(setting: String?, systemLocale: Locale = systemLocale()): String = FORCED_CODE
 
-    /** 当前设备生效的语言代码（供 WebView 与局域网接口读取）。 */
-    fun effectiveCode(context: Context): String = resolveLocaleCode(Prefs.language(context))
+    /** FORCED ENGLISH: code used by WebView and LAN APIs. */
+    fun effectiveCode(context: Context): String = FORCED_CODE
 
     fun systemLocale(): Locale {
         val cfg = android.content.res.Resources.getSystem().configuration
@@ -76,12 +83,9 @@ object AppLocale {
         else -> Locale(code)
     }
 
-    /** 在 Activity.attachBaseContext() 调用：按用户设置覆写语言；`"system"` 时直接透传系统上下文。 */
+    /** FORCED ENGLISH: called from Activity.attachBaseContext(); always applies English. */
     fun wrap(base: Context): Context {
-        val setting = try { Prefs.language(base) } catch (_: Throwable) { SYSTEM }
-        val clean = normalizeSetting(setting)
-        if (clean == SYSTEM) return base
-        val target = toJavaLocale(clean)
+        val target = Locale.ENGLISH
         Locale.setDefault(target)
         val cfg = Configuration(base.resources.configuration)
         cfg.setLocale(target)
