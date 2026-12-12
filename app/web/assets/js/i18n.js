@@ -1,6 +1,7 @@
 // StudyOnTV 学习页轻量多语言运行时（严格 ES5，兼容 Android 5/6 老旧 WebView）
 (function (root) {
-  var SUPPORTED = ['zh-CN', 'zh-TW', 'en', 'vi', 'ja', 'ko', 'es', 'fr', 'de', 'ru', 'th', 'id'];
+  // ENGLISH-ONLY EDITION
+  var SUPPORTED = ['en'];
   var cache = {};
   var currentCode = 'en';
   var currentSetting = 'system';
@@ -13,26 +14,9 @@
     return -1;
   }
 
+  // ENGLISH-ONLY EDITION: any tag resolves to English.
   function matchSupported(tag) {
-    if (!tag || typeof tag !== 'string') return null;
-    var clean = tag.replace(/_/g, '-').replace(/^\s+|\s+$/g, '');
-    if (!clean) return null;
-    for (var i = 0; i < SUPPORTED.length; i++) {
-      if (SUPPORTED[i].toLowerCase() === clean.toLowerCase()) return SUPPORTED[i];
-    }
-    var lower = clean.toLowerCase();
-    var parts = lower.split('-');
-    var base = parts[0] || '';
-    if (base === 'zh') {
-      for (var j = 1; j < parts.length; j++) {
-        if (parts[j] === 'tw' || parts[j] === 'hk' || parts[j] === 'mo' || parts[j] === 'hant') {
-          return 'zh-TW';
-        }
-      }
-      return 'zh-CN';
-    }
-    if (base === 'in' || base === 'id') return 'id';
-    return indexOf(SUPPORTED, base) >= 0 ? base : null;
+    return 'en';
   }
 
   function detectSystemLocale() {
@@ -95,10 +79,6 @@
     if (text === undefined || text === '') {
       var enPack = loadPackSync('en');
       text = enPack[key];
-    }
-    if (text === undefined || text === '') {
-      var zhPack = loadPackSync('zh-CN');
-      text = zhPack[key];
     }
     if (text === undefined || text === '') text = key;
     return format(text, params);

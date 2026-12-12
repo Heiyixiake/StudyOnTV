@@ -27,10 +27,8 @@ import java.util.Locale
 object AppLocale {
     const val SYSTEM = "system"
 
-    val SUPPORTED = listOf(
-        "zh-CN", "zh-TW", "en", "vi", "ja", "ko",
-        "es", "fr", "de", "ru", "th", "id"
-    )
+    // ENGLISH-ONLY EDITION: a single supported language.
+    val SUPPORTED = listOf("en")
 
     val VALID_SETTINGS = listOf(SYSTEM) + SUPPORTED
 
@@ -44,21 +42,8 @@ object AppLocale {
         return matchSupported(trimmed) ?: SYSTEM
     }
 
-    /** Map any BCP-47 / Android Locale tag to one of the 12 supported languages; null if unsupported. */
-    fun matchSupported(tag: String?): String? {
-        if (tag.isNullOrBlank()) return null
-        val normalized = tag.trim().replace('_', '-')
-        SUPPORTED.firstOrNull { it.equals(normalized, ignoreCase = true) }?.let { return it }
-        val lower = normalized.lowercase(Locale.ROOT)
-        val parts = lower.split('-')
-        val lang = parts.firstOrNull().orEmpty()
-        if (lang == "zh") {
-            val traditional = parts.any { it in setOf("tw", "hk", "mo", "hant") }
-            return if (traditional) "zh-TW" else "zh-CN"
-        }
-        if (lang == "in" || lang == "id") return "id"
-        return SUPPORTED.firstOrNull { it.equals(lang, ignoreCase = true) }
-    }
+    /** ENGLISH-ONLY EDITION: every tag resolves to English. */
+    fun matchSupported(tag: String?): String? = "en"
 
     /** FORCED ENGLISH: always return "en" regardless of setting or system locale. */
     fun resolveLocaleCode(setting: String?, systemLocale: Locale = systemLocale()): String = FORCED_CODE

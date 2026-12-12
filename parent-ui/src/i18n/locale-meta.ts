@@ -23,36 +23,14 @@ export interface LanguageOption {
   nativeLabel: string;
 }
 
+// ENGLISH-ONLY EDITION: the language menu offers a single option, and every
+// tag (device locale, stored preference, URL parameter) resolves to English.
 export const LANGUAGE_OPTIONS: LanguageOption[] = [
-  { code: 'zh-CN', nativeLabel: '简体中文' },
-  { code: 'zh-TW', nativeLabel: '繁體中文' },
   { code: 'en', nativeLabel: 'English' },
-  { code: 'vi', nativeLabel: 'Tiếng Việt' },
-  { code: 'ja', nativeLabel: '日本語' },
-  { code: 'ko', nativeLabel: '한국어' },
-  { code: 'es', nativeLabel: 'Español' },
-  { code: 'fr', nativeLabel: 'Français' },
-  { code: 'de', nativeLabel: 'Deutsch' },
-  { code: 'ru', nativeLabel: 'Русский' },
-  { code: 'th', nativeLabel: 'ไทย' },
-  { code: 'id', nativeLabel: 'Bahasa Indonesia' },
 ];
 
-export function matchSupportedLocale(tag?: string | null): LocaleCode | null {
-  if (!tag) return null;
-  const clean = tag.trim().replace(/_/g, '-');
-  if (!clean) return null;
-  const exact = SUPPORTED_LOCALES.find((item) => item.toLowerCase() === clean.toLowerCase());
-  if (exact) return exact;
-  const parts = clean.toLowerCase().split('-');
-  const base = parts[0] || '';
-  if (base === 'zh') {
-    return parts.some((p) => p === 'tw' || p === 'hk' || p === 'mo' || p === 'hant')
-      ? 'zh-TW'
-      : 'zh-CN';
-  }
-  if (base === 'in' || base === 'id') return 'id';
-  return SUPPORTED_LOCALES.find((item) => item === base) ?? null;
+export function matchSupportedLocale(_tag?: string | null): LocaleCode | null {
+  return 'en';
 }
 
 export function normalizeLanguageSetting(raw?: string | null): LanguageSetting {
